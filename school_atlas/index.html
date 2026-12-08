@@ -80,7 +80,7 @@
               <a target = _blank rel = "noopener" href = "https://www.statistik.at/atlas/schulen/">atlas at this link</a>, which is
               however cumbersome to use since one has to click on every individual school to get this type of information,
               and some data are partially obfuscated (see details below).
-              The table below is generated using data from that atlas, but displaying them in a simper form. 
+              The table below is generated using data from that atlas, but displaying them in a simpler form. 
               It is likely that similar analysis have been done already
               also by other people, I do not claim originality :-) and I would be happy to know about other similar attempts.
             </p>
@@ -88,10 +88,9 @@
             <br>
             
             <p>
-              The next report with the data of students attending the school year 2025/26 is expected to be published at the end of
-              November or at the beginning of December 2026; it is however not clear if the new data needed for generating the table below
-              will be automatically updated in the atlas at the same time, or only in the next few weeks. 
-              If I will have some time (and if the data are still available in the same format), I will update this website accordingly, 
+              The next report with the data of students attending the school year 2025/26 is expected to be published 
+              in December 2026. 
+              If I have some time (and if the data are still available in the same format), I will update this website accordingly, 
               but I cannot promise anything at the moment.
             </p>
 
@@ -104,14 +103,14 @@
             <br>
             
             <p>
-              (1) In the atlas of Statistik Austria there are some movements of students listed as "&leq; 6"; 
+              (1) In the atlas of Statistik Austria, there are some movements of students listed as "&leq; 6"; 
               in the actual data, those movements are instead
               all equal to zero, and the atlas is manually coded in order to display "&leq; 6" in these cases, 
               even if this sounds completely useless on first view. However, comparing the number of children for each school with the number
               of "outgoing" children at the end of their 4th year, it is clear that some outgoing students are actually missing and indeed hidden
               in the zero data in the database of Statistik Austria. The most likely reason for that is a data privacy issue: providing exact
               numbers &leq; 6 for a given school means being able, at least in certain cases, to de-anonymize some data. As such, we can assume that
-              Statistik Austria indeed puts to zero each data &leq; 6 in their (public) database, and then provides a hint on this using the
+              Statistik Austria indeed sets each data &leq; 6 in their (public) database, and then provides a hint on this using the
               manually coded "&leq; 6" information. In order to estimate what is missing, in the table below I proceeded as follows:
             </p>
             <ul>
@@ -121,15 +120,15 @@
                 than the classes for the 1st year of elementary school, and sometimes even integrated as part of a normal 1st class.</p>
               </li>
               <li>
-                <p>For each school separately, I assumed a constant amount of students in the various classes, 
+                <p>For each school separately, I assumed a constant number of students in the various classes, 
                 and of classes in the various years (= same amount of 1st, 2nd, 3rd, and 4th classes). This is not true in the case of newly created elementary schools,
-                but in this scenario, we are normally not dealing with outgoing students until an entire cycle of 4 years has passed, hence the
-                data of outgoing students will be zero anyway, thus this assumption should not impact significantly the final result.</p>
+                but in this scenario, we are normally not dealing with outgoing students until an entire cycle of 4 years has passed; hence the
+                data of outgoing students will be zero anyway; thus this assumption should not impact the final result significantly.</p>
               </li>
               <li>
                 <p>For each school separately, I assumed that all the target schools for the students "&leq; 6" attracted the same average 
                 number of students: if a target school appears with the description "&leq; 6", it means that there is for sure 
-                at least 1 student that went to that school and possibly up to additional 5 students obfuscated in the data. 
+                at least 1 student that went to that school and possibly up to an additional 5 students obfuscated in the data. 
                 As such: 1 student is considered "confirmed" for each such data.</p>
               </li>
             </ul>
